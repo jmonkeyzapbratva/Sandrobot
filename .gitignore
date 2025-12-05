@@ -1,0 +1,6 @@
+config.json
+.env
+*.session
+auth_info.json
+auth_info_baileys.json
+credentials.json
